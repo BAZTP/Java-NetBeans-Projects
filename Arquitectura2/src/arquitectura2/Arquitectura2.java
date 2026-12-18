@@ -13,6 +13,7 @@ public class Arquitectura2 {
     public static void main(String[] args) {
         int operand1 = 10;
         int operand2 = 6;
+
         int addResult = alu("ADD", operand1, operand2);
         int subResult = alu("SUB", operand1, operand2);
         int andResult = alu("AND", operand1, operand2);
@@ -43,6 +44,7 @@ public class Arquitectura2 {
                 break;
             case "XOR":
                 result = operand1 ^ operand2;
+                break;
         }
 
         return result;

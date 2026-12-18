@@ -70,7 +70,4 @@ public class BATZ2_1 {
     
     
     
-    
-    
-    
 }

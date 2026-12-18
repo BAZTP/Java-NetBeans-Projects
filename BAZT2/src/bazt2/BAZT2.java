@@ -27,6 +27,7 @@ public class BAZT2 {
         
         
         
+        
 //        System.out.println("Tabla de posiciones de campeonato de fubtol");
 //        System.out.println("P |Equipo        | PJ |PG |PE |PP | GF |GC |DFG|PTS");
 //        Equipos a=new Equipos("1.","Aucas     ",11,6,5,0,11,5,6,23);

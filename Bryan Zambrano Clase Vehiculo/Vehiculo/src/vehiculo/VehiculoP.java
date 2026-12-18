@@ -21,7 +21,6 @@ public class VehiculoP {
       this.Modelo=Modelo;
       this.Color=Color;
       this.Tarifa=Tarifa;
-      this.Disponible=Disponible;
   }
     public String getMatricula(){
         return this.Matricula;
